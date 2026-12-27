@@ -1,0 +1,24 @@
+{
+ "before": {
+  "files": 3,
+  "lines": 523,
+  "functions": 12,
+  "longest_function": 440,
+  "mean_function": 37.5,
+  "mean_complexity": 2.7,
+  "max_complexity": 9,
+  "pylint": 5.05,
+  "bandit": 3
+ },
+ "after": {
+  "files": 21,
+  "lines": 1215,
+  "functions": 81,
+  "longest_function": 37,
+  "mean_function": 8.0,
+  "mean_complexity": 2.0,
+  "max_complexity": 8,
+  "pylint": 10.0,
+  "bandit": 0
+ }
+}

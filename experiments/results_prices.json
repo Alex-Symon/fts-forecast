@@ -1,0 +1,1256 @@
+{
+ "summary": {
+  "configurations": 60,
+  "1": {
+   "naive": {
+    "geo_mean_ratio": 1.0,
+    "worst": 1.0,
+    "better_than_naive": 0,
+    "p_auto_better": null
+   },
+   "drift": {
+    "geo_mean_ratio": 0.9994988654182492,
+    "worst": 1.0074025695122837,
+    "better_than_naive": 12,
+    "p_auto_better": 0.3882844168692827
+   },
+   "ets": {
+    "geo_mean_ratio": 1.0011657206004596,
+    "worst": 1.020803608443163,
+    "better_than_naive": 9,
+    "p_auto_better": 0.06206723116338253
+   },
+   "arima": {
+    "geo_mean_ratio": 1.0111607443411168,
+    "worst": 1.0488496308216955,
+    "better_than_naive": 8,
+    "p_auto_better": 0.00015637744218111038
+   },
+   "linear": {
+    "geo_mean_ratio": 2.5925309063197868,
+    "worst": 2.9743384895330016,
+    "better_than_naive": 0,
+    "p_auto_better": 9.313225746154785e-10
+   },
+   "linear_x1.04": {
+    "geo_mean_ratio": 3.9773391943676923,
+    "worst": 7.26074717435442,
+    "better_than_naive": 0,
+    "p_auto_better": 9.313225746154785e-10
+   },
+   "auto": {
+    "geo_mean_ratio": 1.0,
+    "worst": 1.0,
+    "better_than_naive": 0,
+    "p_auto_better": null
+   },
+   "auto_without_test": {
+    "geo_mean_ratio": 1.0016083278949,
+    "worst": 1.0196575305046796,
+    "better_than_naive": 6,
+    "p_auto_better": 0.06292926236965861
+   }
+  },
+  "7": {
+   "naive": {
+    "geo_mean_ratio": 1.0,
+    "worst": 1.0,
+    "better_than_naive": 0,
+    "p_auto_better": null
+   },
+   "drift": {
+    "geo_mean_ratio": 0.9944299595169608,
+    "worst": 1.044316579344371,
+    "better_than_naive": 16,
+    "p_auto_better": 0.7219433626160026
+   },
+   "ets": {
+    "geo_mean_ratio": 0.9971505777042429,
+    "worst": 1.0142665962213,
+    "better_than_naive": 16,
+    "p_auto_better": 0.8857235889881849
+   },
+   "arima": {
+    "geo_mean_ratio": 1.0003056307432738,
+    "worst": 1.0686705349746164,
+    "better_than_naive": 13,
+    "p_auto_better": 0.4039152078330517
+   },
+   "linear": {
+    "geo_mean_ratio": 1.3972382767909013,
+    "worst": 2.4252397718083847,
+    "better_than_naive": 0,
+    "p_auto_better": 9.313225746154785e-10
+   },
+   "linear_x1.04": {
+    "geo_mean_ratio": 2.099914606214644,
+    "worst": 3.929792373157297,
+    "better_than_naive": 0,
+    "p_auto_better": 9.313225746154785e-10
+   },
+   "auto": {
+    "geo_mean_ratio": 1.0,
+    "worst": 1.0,
+    "better_than_naive": 0,
+    "p_auto_better": null
+   },
+   "auto_without_test": {
+    "geo_mean_ratio": 1.001264488916025,
+    "worst": 1.0536186371821161,
+    "better_than_naive": 11,
+    "p_auto_better": 0.4702404929502198
+   }
+  },
+  "all": {
+   "naive": {
+    "geo_mean_ratio": 1.0,
+    "worst": 1.0,
+    "better_than_naive": 0,
+    "p_auto_better": null
+   },
+   "drift": {
+    "geo_mean_ratio": 0.99696119095736,
+    "worst": 1.044316579344371,
+    "better_than_naive": 28,
+    "p_auto_better": 0.6599218187574656
+   },
+   "ets": {
+    "geo_mean_ratio": 0.9991561322808526,
+    "worst": 1.020803608443163,
+    "better_than_naive": 25,
+    "p_auto_better": 0.44147442804530995
+   },
+   "arima": {
+    "geo_mean_ratio": 1.0057185422129689,
+    "worst": 1.0686705349746164,
+    "better_than_naive": 21,
+    "p_auto_better": 0.009428361987533211
+   },
+   "linear": {
+    "geo_mean_ratio": 1.9032560038190902,
+    "worst": 2.9743384895330016,
+    "better_than_naive": 0,
+    "p_auto_better": 8.147778971559672e-12
+   },
+   "linear_x1.04": {
+    "geo_mean_ratio": 2.889995271297637,
+    "worst": 7.26074717435442,
+    "better_than_naive": 0,
+    "p_auto_better": 8.147778971559672e-12
+   },
+   "auto": {
+    "geo_mean_ratio": 1.0,
+    "worst": 1.0,
+    "better_than_naive": 0,
+    "p_auto_better": null
+   },
+   "auto_without_test": {
+    "geo_mean_ratio": 1.001436393648504,
+    "worst": 1.0536186371821161,
+    "better_than_naive": 17,
+    "p_auto_better": 0.24229243299901898
+   }
+  },
+  "interval_coverage": {
+   "1": 0.7856666666666668,
+   "7": 0.752721088435374
+  },
+  "fallbacks": 40,
+  "chosen": {
+   "naive": 60,
+   "drift": 0,
+   "ets": 0,
+   "arima": 0,
+   "linear": 0
+  },
+  "best_by_error": {
+   "naive": 20,
+   "drift": 18,
+   "ets": 11,
+   "arima": 11,
+   "linear": 0
+  }
+ },
+ "rows": [
+  {
+   "asset": "S&P 500",
+   "start": "1999-01-20",
+   "end": "2001-01-12",
+   "horizon": 1,
+   "chosen": "naive",
+   "best_by_error": "drift",
+   "fallback": true,
+   "holdout_rmse": {
+    "naive": 19.247827936237396,
+    "drift": 19.300180393870278,
+    "ets": 19.25846708169944,
+    "arima": 19.349007713610245,
+    "linear": 38.510980514047574,
+    "linear_x1.04": 76.85438967135003
+   },
+   "interval_coverage": 0.68
+  },
+  {
+   "asset": "S&P 500",
+   "start": "1999-01-20",
+   "end": "2001-01-12",
+   "horizon": 7,
+   "chosen": "naive",
+   "best_by_error": "naive",
+   "fallback": false,
+   "holdout_rmse": {
+    "naive": 37.05481414339964,
+    "drift": 37.646580865239876,
+    "ets": 37.04250858742502,
+    "arima": 35.03147977298033,
+    "linear": 38.5259875243797,
+    "linear_x1.04": 77.33765530952375
+   },
+   "interval_coverage": 0.7244897959183674
+  },
+  {
+   "asset": "S&P 500",
+   "start": "2001-01-16",
+   "end": "2003-01-16",
+   "horizon": 1,
+   "chosen": "naive",
+   "best_by_error": "drift",
+   "fallback": true,
+   "holdout_rmse": {
+    "naive": 14.814412510111435,
+    "drift": 14.838082452274817,
+    "ets": 14.82100184219088,
+    "arima": 15.116926671872246,
+    "linear": 37.16497764795773,
+    "linear_x1.04": 55.439471004089384
+   },
+   "interval_coverage": 0.96
+  },
+  {
+   "asset": "S&P 500",
+   "start": "2001-01-16",
+   "end": "2003-01-16",
+   "horizon": 7,
+   "chosen": "naive",
+   "best_by_error": "drift",
+   "fallback": true,
+   "holdout_rmse": {
+    "naive": 27.8224557311039,
+    "drift": 27.701746063649296,
+    "ets": 27.854640795756406,
+    "arima": 27.893826235679665,
+    "linear": 38.98763164642764,
+    "linear_x1.04": 57.72979488823962
+   },
+   "interval_coverage": 0.7448979591836735
+  },
+  {
+   "asset": "S&P 500",
+   "start": "2003-01-17",
+   "end": "2005-01-13",
+   "horizon": 1,
+   "chosen": "naive",
+   "best_by_error": "naive",
+   "fallback": false,
+   "holdout_rmse": {
+    "naive": 7.2822145802018765,
+    "drift": 7.250072136865605,
+    "ets": 7.358644642789834,
+    "arima": 7.462299682287246,
+    "linear": 19.899916058118496,
+    "linear_x1.04": 44.04811990879368
+   },
+   "interval_coverage": 0.91
+  },
+  {
+   "asset": "S&P 500",
+   "start": "2003-01-17",
+   "end": "2005-01-13",
+   "horizon": 7,
+   "chosen": "naive",
+   "best_by_error": "naive",
+   "fallback": false,
+   "holdout_rmse": {
+    "naive": 14.647264167237115,
+    "drift": 14.229816421091666,
+    "ets": 14.79332536852173,
+    "arima": 14.638230648386267,
+    "linear": 19.771995207714614,
+    "linear_x1.04": 43.86357131480018
+   },
+   "interval_coverage": 0.8469387755102041
+  },
+  {
+   "asset": "S&P 500",
+   "start": "2005-01-14",
+   "end": "2007-01-12",
+   "horizon": 1,
+   "chosen": "naive",
+   "best_by_error": "drift",
+   "fallback": true,
+   "holdout_rmse": {
+    "naive": 6.258115112369472,
+    "drift": 6.194963262543802,
+    "ets": 6.297726146879531,
+    "arima": 6.244353060239667,
+    "linear": 16.19038266465875,
+    "linear_x1.04": 45.438591618921336
+   },
+   "interval_coverage": 0.97
+  },
+  {
+   "asset": "S&P 500",
+   "start": "2005-01-14",
+   "end": "2007-01-12",
+   "horizon": 7,
+   "chosen": "naive",
+   "best_by_error": "arima",
+   "fallback": true,
+   "holdout_rmse": {
+    "naive": 11.539614344421631,
+    "drift": 10.692958749876674,
+    "ets": 11.470699824401317,
+    "arima": 11.76757861529126,
+    "linear": 17.141174898804405,
+    "linear_x1.04": 43.54106554284879
+   },
+   "interval_coverage": 0.9795918367346939
+  },
+  {
+   "asset": "S&P 500",
+   "start": "2007-01-16",
+   "end": "2009-01-09",
+   "horizon": 1,
+   "chosen": "naive",
+   "best_by_error": "ets",
+   "fallback": true,
+   "holdout_rmse": {
+    "naive": 36.491913727512184,
+    "drift": 36.437589632474136,
+    "ets": 36.0458472080038,
+    "arima": 36.18466316165883,
+    "linear": 76.12448833069097,
+    "linear_x1.04": 95.45755553829662
+   },
+   "interval_coverage": 0.48
+  },
+  {
+   "asset": "S&P 500",
+   "start": "2007-01-16",
+   "end": "2009-01-09",
+   "horizon": 7,
+   "chosen": "naive",
+   "best_by_error": "arima",
+   "fallback": true,
+   "holdout_rmse": {
+    "naive": 60.77877179959517,
+    "drift": 59.936824945036456,
+    "ets": 58.874587665555374,
+    "arima": 58.86749881586474,
+    "linear": 79.70335069447792,
+    "linear_x1.04": 98.64260374056579
+   },
+   "interval_coverage": 0.45918367346938777
+  },
+  {
+   "asset": "S&P 500",
+   "start": "2009-01-12",
+   "end": "2011-01-06",
+   "horizon": 1,
+   "chosen": "naive",
+   "best_by_error": "naive",
+   "fallback": false,
+   "holdout_rmse": {
+    "naive": 9.789907399094654,
+    "drift": 9.687013406716778,
+    "ets": 9.7594480655409,
+    "arima": 9.785637957996757,
+    "linear": 26.037148653769208,
+    "linear_x1.04": 41.255859500906745
+   },
+   "interval_coverage": 0.91
+  },
+  {
+   "asset": "S&P 500",
+   "start": "2009-01-12",
+   "end": "2011-01-06",
+   "horizon": 7,
+   "chosen": "naive",
+   "best_by_error": "ets",
+   "fallback": true,
+   "holdout_rmse": {
+    "naive": 19.90315312371922,
+    "drift": 18.881041045895397,
+    "ets": 19.82934257944491,
+    "arima": 20.40137044938908,
+    "linear": 26.310483409060105,
+    "linear_x1.04": 39.25333674530541
+   },
+   "interval_coverage": 0.9387755102040817
+  },
+  {
+   "asset": "S&P 500",
+   "start": "2011-01-07",
+   "end": "2013-01-07",
+   "horizon": 1,
+   "chosen": "naive",
+   "best_by_error": "drift",
+   "fallback": true,
+   "holdout_rmse": {
+    "naive": 10.855545418324265,
+    "drift": 10.855028121073794,
+    "ets": 10.947697532095708,
+    "arima": 11.114944422105834,
+    "linear": 28.06703253682342,
+    "linear_x1.04": 51.26299056248947
+   },
+   "interval_coverage": 0.88
+  },
+  {
+   "asset": "S&P 500",
+   "start": "2011-01-07",
+   "end": "2013-01-07",
+   "horizon": 7,
+   "chosen": "naive",
+   "best_by_error": "arima",
+   "fallback": true,
+   "holdout_rmse": {
+    "naive": 21.709240943853658,
+    "drift": 21.394827376229202,
+    "ets": 21.482793499477722,
+    "arima": 20.397092772325,
+    "linear": 28.611766523854552,
+    "linear_x1.04": 50.31510934304109
+   },
+   "interval_coverage": 0.9591836734693877
+  },
+  {
+   "asset": "S&P 500",
+   "start": "2013-01-08",
+   "end": "2015-01-05",
+   "horizon": 1,
+   "chosen": "naive",
+   "best_by_error": "ets",
+   "fallback": true,
+   "holdout_rmse": {
+    "naive": 15.792732310169011,
+    "drift": 15.795469349983483,
+    "ets": 15.872348109778029,
+    "arima": 15.921174325795937,
+    "linear": 46.97293156502713,
+    "linear_x1.04": 85.71589971411827
+   },
+   "interval_coverage": 0.71
+  },
+  {
+   "asset": "S&P 500",
+   "start": "2013-01-08",
+   "end": "2015-01-05",
+   "horizon": 7,
+   "chosen": "naive",
+   "best_by_error": "drift",
+   "fallback": true,
+   "holdout_rmse": {
+    "naive": 33.0192841239174,
+    "drift": 32.83020511319469,
+    "ets": 32.64922291250709,
+    "arima": 33.10978419701958,
+    "linear": 46.9025192983368,
+    "linear_x1.04": 85.12638212746549
+   },
+   "interval_coverage": 0.6836734693877551
+  },
+  {
+   "asset": "S&P 500",
+   "start": "2015-01-06",
+   "end": "2016-12-30",
+   "horizon": 1,
+   "chosen": "naive",
+   "best_by_error": "arima",
+   "fallback": true,
+   "holdout_rmse": {
+    "naive": 13.07406807364755,
+    "drift": 13.076306068247087,
+    "ets": 13.07429331752116,
+    "arima": 13.22068857489717,
+    "linear": 36.05575683943502,
+    "linear_x1.04": 71.66494689978121
+   },
+   "interval_coverage": 0.89
+  },
+  {
+   "asset": "S&P 500",
+   "start": "2015-01-06",
+   "end": "2016-12-30",
+   "horizon": 7,
+   "chosen": "naive",
+   "best_by_error": "naive",
+   "fallback": false,
+   "holdout_rmse": {
+    "naive": 17.810598079093506,
+    "drift": 17.9171872919168,
+    "ets": 17.798949104818707,
+    "arima": 19.03366137740273,
+    "linear": 37.34895042772036,
+    "linear_x1.04": 69.99195249259166
+   },
+   "interval_coverage": 1.0
+  },
+  {
+   "asset": "S&P 500",
+   "start": "2017-01-03",
+   "end": "2018-12-31",
+   "horizon": 1,
+   "chosen": "naive",
+   "best_by_error": "drift",
+   "fallback": true,
+   "holdout_rmse": {
+    "naive": 32.336029312090375,
+    "drift": 32.50214358182005,
+    "ets": 32.50271826212321,
+    "arima": 33.433607637326,
+    "linear": 83.95079566472826,
+    "linear_x1.04": 159.73801940496298
+   },
+   "interval_coverage": 0.65
+  },
+  {
+   "asset": "S&P 500",
+   "start": "2017-01-03",
+   "end": "2018-12-31",
+   "horizon": 7,
+   "chosen": "naive",
+   "best_by_error": "drift",
+   "fallback": true,
+   "holdout_rmse": {
+    "naive": 64.72303706442,
+    "drift": 66.990177486042,
+    "ets": 64.79399168175833,
+    "arima": 64.78567727950127,
+    "linear": 85.67887535503672,
+    "linear_x1.04": 162.57988736581436
+   },
+   "interval_coverage": 0.5816326530612245
+  },
+  {
+   "asset": "NASDAQ",
+   "start": "1999-01-20",
+   "end": "2001-01-12",
+   "horizon": 1,
+   "chosen": "naive",
+   "best_by_error": "naive",
+   "fallback": false,
+   "holdout_rmse": {
+    "naive": 104.46250879996623,
+    "drift": 104.83017221642481,
+    "ets": 104.50497992571883,
+    "arima": 105.38042234786002,
+    "linear": 244.0675386932452,
+    "linear_x1.04": 328.8022342582969
+   },
+   "interval_coverage": 0.63
+  },
+  {
+   "asset": "NASDAQ",
+   "start": "1999-01-20",
+   "end": "2001-01-12",
+   "horizon": 7,
+   "chosen": "naive",
+   "best_by_error": "naive",
+   "fallback": false,
+   "holdout_rmse": {
+    "naive": 209.82183721156764,
+    "drift": 213.93899705863302,
+    "ets": 211.28794795771753,
+    "arima": 202.9784642116489,
+    "linear": 246.63849418174837,
+    "linear_x1.04": 333.6340277656491
+   },
+   "interval_coverage": 0.5918367346938775
+  },
+  {
+   "asset": "NASDAQ",
+   "start": "2001-01-16",
+   "end": "2003-01-16",
+   "horizon": 1,
+   "chosen": "naive",
+   "best_by_error": "drift",
+   "fallback": true,
+   "holdout_rmse": {
+    "naive": 27.670352935386784,
+    "drift": 27.875184646420408,
+    "ets": 27.681244966206215,
+    "arima": 29.02203946098645,
+    "linear": 73.17270047565842,
+    "linear_x1.04": 102.75717662050364
+   },
+   "interval_coverage": 0.96
+  },
+  {
+   "asset": "NASDAQ",
+   "start": "2001-01-16",
+   "end": "2003-01-16",
+   "horizon": 7,
+   "chosen": "naive",
+   "best_by_error": "drift",
+   "fallback": true,
+   "holdout_rmse": {
+    "naive": 49.406746770452145,
+    "drift": 50.78871974138967,
+    "ets": 49.416858683835194,
+    "arima": 49.72714805792792,
+    "linear": 77.828425888588,
+    "linear_x1.04": 108.06784688331098
+   },
+   "interval_coverage": 0.8163265306122449
+  },
+  {
+   "asset": "NASDAQ",
+   "start": "2003-01-17",
+   "end": "2005-01-13",
+   "horizon": 1,
+   "chosen": "naive",
+   "best_by_error": "naive",
+   "fallback": false,
+   "holdout_rmse": {
+    "naive": 17.502030583984137,
+    "drift": 17.400382121669868,
+    "ets": 17.52585876087864,
+    "arima": 17.639396588287873,
+    "linear": 46.364892610766226,
+    "linear_x1.04": 75.4634172118761
+   },
+   "interval_coverage": 0.97
+  },
+  {
+   "asset": "NASDAQ",
+   "start": "2003-01-17",
+   "end": "2005-01-13",
+   "horizon": 7,
+   "chosen": "naive",
+   "best_by_error": "arima",
+   "fallback": true,
+   "holdout_rmse": {
+    "naive": 34.26932758694463,
+    "drift": 32.989216929022774,
+    "ets": 34.23987662398625,
+    "arima": 34.34762565101192,
+    "linear": 46.26042562042692,
+    "linear_x1.04": 75.2545774407841
+   },
+   "interval_coverage": 0.9387755102040817
+  },
+  {
+   "asset": "NASDAQ",
+   "start": "2005-01-14",
+   "end": "2007-01-12",
+   "horizon": 1,
+   "chosen": "naive",
+   "best_by_error": "naive",
+   "fallback": false,
+   "holdout_rmse": {
+    "naive": 17.178409948667092,
+    "drift": 17.100025570494033,
+    "ets": 17.178409964091767,
+    "arima": 17.15385958835223,
+    "linear": 44.456860836682246,
+    "linear_x1.04": 72.287372963081
+   },
+   "interval_coverage": 0.96
+  },
+  {
+   "asset": "NASDAQ",
+   "start": "2005-01-14",
+   "end": "2007-01-12",
+   "horizon": 7,
+   "chosen": "naive",
+   "best_by_error": "arima",
+   "fallback": true,
+   "holdout_rmse": {
+    "naive": 32.77930584059038,
+    "drift": 31.982487842563998,
+    "ets": 32.77930580089233,
+    "arima": 33.74483559632216,
+    "linear": 45.252649792506304,
+    "linear_x1.04": 70.86688703596434
+   },
+   "interval_coverage": 0.8469387755102041
+  },
+  {
+   "asset": "NASDAQ",
+   "start": "2007-01-16",
+   "end": "2009-01-09",
+   "horizon": 1,
+   "chosen": "naive",
+   "best_by_error": "ets",
+   "fallback": true,
+   "holdout_rmse": {
+    "naive": 63.83693506585649,
+    "drift": 63.74573727829873,
+    "ets": 63.510603978600365,
+    "arima": 63.6595777101026,
+    "linear": 147.00372163901343,
+    "linear_x1.04": 189.9378841149139
+   },
+   "interval_coverage": 0.48
+  },
+  {
+   "asset": "NASDAQ",
+   "start": "2007-01-16",
+   "end": "2009-01-09",
+   "horizon": 7,
+   "chosen": "naive",
+   "best_by_error": "ets",
+   "fallback": true,
+   "holdout_rmse": {
+    "naive": 117.30534983670181,
+    "drift": 116.30684821396449,
+    "ets": 115.71204628075606,
+    "arima": 116.39906935362022,
+    "linear": 157.35868408925518,
+    "linear_x1.04": 200.72684905665292
+   },
+   "interval_coverage": 0.4489795918367347
+  },
+  {
+   "asset": "NASDAQ",
+   "start": "2009-01-12",
+   "end": "2011-01-06",
+   "horizon": 1,
+   "chosen": "naive",
+   "best_by_error": "naive",
+   "fallback": false,
+   "holdout_rmse": {
+    "naive": 22.647107500936475,
+    "drift": 22.287861045324824,
+    "ets": 22.56189108881619,
+    "arima": 22.501965741142524,
+    "linear": 62.116762010329126,
+    "linear_x1.04": 85.44408985316005
+   },
+   "interval_coverage": 0.9
+  },
+  {
+   "asset": "NASDAQ",
+   "start": "2009-01-12",
+   "end": "2011-01-06",
+   "horizon": 7,
+   "chosen": "naive",
+   "best_by_error": "naive",
+   "fallback": false,
+   "holdout_rmse": {
+    "naive": 45.84493912519469,
+    "drift": 42.545536497588586,
+    "ets": 45.85837663130172,
+    "arima": 46.68038130056879,
+    "linear": 62.65995573510253,
+    "linear_x1.04": 79.448349876052
+   },
+   "interval_coverage": 0.9489795918367347
+  },
+  {
+   "asset": "NASDAQ",
+   "start": "2011-01-07",
+   "end": "2013-01-07",
+   "horizon": 1,
+   "chosen": "naive",
+   "best_by_error": "drift",
+   "fallback": true,
+   "holdout_rmse": {
+    "naive": 26.53418020808855,
+    "drift": 26.552337601927082,
+    "ets": 26.728889278520366,
+    "arima": 26.98569829832846,
+    "linear": 68.75338779506266,
+    "linear_x1.04": 117.6627135924968
+   },
+   "interval_coverage": 0.91
+  },
+  {
+   "asset": "NASDAQ",
+   "start": "2011-01-07",
+   "end": "2013-01-07",
+   "horizon": 7,
+   "chosen": "naive",
+   "best_by_error": "arima",
+   "fallback": true,
+   "holdout_rmse": {
+    "naive": 55.27740765073299,
+    "drift": 54.97821317007409,
+    "ets": 54.95043830498516,
+    "arima": 53.07845402653276,
+    "linear": 70.02592542506466,
+    "linear_x1.04": 116.32316620865913
+   },
+   "interval_coverage": 0.9387755102040817
+  },
+  {
+   "asset": "NASDAQ",
+   "start": "2013-01-08",
+   "end": "2015-01-05",
+   "horizon": 1,
+   "chosen": "naive",
+   "best_by_error": "ets",
+   "fallback": true,
+   "holdout_rmse": {
+    "naive": 40.98120634101051,
+    "drift": 40.95777947562526,
+    "ets": 41.045143554975525,
+    "arima": 41.9384096235228,
+    "linear": 117.8769337529753,
+    "linear_x1.04": 203.8066315675364
+   },
+   "interval_coverage": 0.65
+  },
+  {
+   "asset": "NASDAQ",
+   "start": "2013-01-08",
+   "end": "2015-01-05",
+   "horizon": 7,
+   "chosen": "naive",
+   "best_by_error": "drift",
+   "fallback": true,
+   "holdout_rmse": {
+    "naive": 82.44691200378413,
+    "drift": 81.52737861264421,
+    "ets": 82.15800604127435,
+    "arima": 83.07176919176474,
+    "linear": 117.49881131092378,
+    "linear_x1.04": 202.55182571304888
+   },
+   "interval_coverage": 0.7551020408163265
+  },
+  {
+   "asset": "NASDAQ",
+   "start": "2015-01-06",
+   "end": "2016-12-30",
+   "horizon": 1,
+   "chosen": "naive",
+   "best_by_error": "drift",
+   "fallback": true,
+   "holdout_rmse": {
+    "naive": 37.750619132784045,
+    "drift": 37.7583257482673,
+    "ets": 37.75061908768374,
+    "arima": 37.944389876197015,
+    "linear": 109.09259175662258,
+    "linear_x1.04": 158.77659026412167
+   },
+   "interval_coverage": 0.87
+  },
+  {
+   "asset": "NASDAQ",
+   "start": "2015-01-06",
+   "end": "2016-12-30",
+   "horizon": 7,
+   "chosen": "naive",
+   "best_by_error": "naive",
+   "fallback": false,
+   "holdout_rmse": {
+    "naive": 47.10410953244453,
+    "drift": 47.11231575676141,
+    "ets": 47.10410955596486,
+    "arima": 48.914828730040774,
+    "linear": 114.23875985370293,
+    "linear_x1.04": 152.60937608868215
+   },
+   "interval_coverage": 1.0
+  },
+  {
+   "asset": "NASDAQ",
+   "start": "2017-01-03",
+   "end": "2018-12-31",
+   "horizon": 1,
+   "chosen": "naive",
+   "best_by_error": "drift",
+   "fallback": true,
+   "holdout_rmse": {
+    "naive": 112.22507715292132,
+    "drift": 112.92939730248906,
+    "ets": 112.70245162776877,
+    "arima": 115.73315669532087,
+    "linear": 275.43969611417816,
+    "linear_x1.04": 477.4470442603411
+   },
+   "interval_coverage": 0.69
+  },
+  {
+   "asset": "NASDAQ",
+   "start": "2017-01-03",
+   "end": "2018-12-31",
+   "horizon": 7,
+   "chosen": "naive",
+   "best_by_error": "drift",
+   "fallback": true,
+   "holdout_rmse": {
+    "naive": 210.92675759322643,
+    "drift": 220.27430998195754,
+    "ets": 211.02695336721922,
+    "arima": 210.06675361821448,
+    "linear": 280.0592748403148,
+    "linear_x1.04": 487.8923925821708
+   },
+   "interval_coverage": 0.6122448979591837
+  },
+  {
+   "asset": "WTI",
+   "start": "1999-01-06",
+   "end": "2001-01-04",
+   "horizon": 1,
+   "chosen": "naive",
+   "best_by_error": "arima",
+   "fallback": true,
+   "holdout_rmse": {
+    "naive": 0.9951798832371962,
+    "drift": 0.998038125683152,
+    "ets": 0.9951798834112311,
+    "arima": 1.004876330562941,
+    "linear": 2.4901892119133615,
+    "linear_x1.04": 2.924118216174711
+   },
+   "interval_coverage": 0.79
+  },
+  {
+   "asset": "WTI",
+   "start": "1999-01-06",
+   "end": "2001-01-04",
+   "horizon": 7,
+   "chosen": "naive",
+   "best_by_error": "naive",
+   "fallback": false,
+   "holdout_rmse": {
+    "naive": 1.6406202162223749,
+    "drift": 1.6725142068763204,
+    "ets": 1.640620217279474,
+    "arima": 1.641182212277129,
+    "linear": 2.5092100944850673,
+    "linear_x1.04": 2.93832721955627
+   },
+   "interval_coverage": 0.7755102040816326
+  },
+  {
+   "asset": "WTI",
+   "start": "2001-01-05",
+   "end": "2003-01-08",
+   "horizon": 1,
+   "chosen": "naive",
+   "best_by_error": "arima",
+   "fallback": true,
+   "holdout_rmse": {
+    "naive": 0.5738789070875492,
+    "drift": 0.5744292190550295,
+    "ets": 0.5739696920010015,
+    "arima": 0.5851599492096148,
+    "linear": 1.6200526594895688,
+    "linear_x1.04": 1.6068346639572197
+   },
+   "interval_coverage": 0.75
+  },
+  {
+   "asset": "WTI",
+   "start": "2001-01-05",
+   "end": "2003-01-08",
+   "horizon": 7,
+   "chosen": "naive",
+   "best_by_error": "drift",
+   "fallback": true,
+   "holdout_rmse": {
+    "naive": 1.0484580514804998,
+    "drift": 1.04987059949841,
+    "ets": 1.0485001769394577,
+    "arima": 1.09503008565295,
+    "linear": 1.6188841250410342,
+    "linear_x1.04": 1.6116615277364095
+   },
+   "interval_coverage": 0.8775510204081632
+  },
+  {
+   "asset": "WTI",
+   "start": "2003-01-09",
+   "end": "2005-01-12",
+   "horizon": 1,
+   "chosen": "naive",
+   "best_by_error": "drift",
+   "fallback": true,
+   "holdout_rmse": {
+    "naive": 1.1885242950819304,
+    "drift": 1.1908637880815947,
+    "ets": 1.2132498891420014,
+    "arima": 1.2098807365302113,
+    "linear": 3.4046952687450838,
+    "linear_x1.04": 3.990215772627201
+   },
+   "interval_coverage": 0.66
+  },
+  {
+   "asset": "WTI",
+   "start": "2003-01-09",
+   "end": "2005-01-12",
+   "horizon": 7,
+   "chosen": "naive",
+   "best_by_error": "arima",
+   "fallback": true,
+   "holdout_rmse": {
+    "naive": 2.7262482630598295,
+    "drift": 2.724912922591035,
+    "ets": 2.7551246841158354,
+    "arima": 2.657882988162761,
+    "linear": 3.375767972420737,
+    "linear_x1.04": 4.074660205422444
+   },
+   "interval_coverage": 0.4897959183673469
+  },
+  {
+   "asset": "WTI",
+   "start": "2005-01-13",
+   "end": "2007-01-16",
+   "horizon": 1,
+   "chosen": "naive",
+   "best_by_error": "naive",
+   "fallback": false,
+   "holdout_rmse": {
+    "naive": 1.1450441039540793,
+    "drift": 1.1525842514950422,
+    "ets": 1.1504589972268238,
+    "arima": 1.164304336157229,
+    "linear": 3.1185056368823947,
+    "linear_x1.04": 4.866216292493659
+   },
+   "interval_coverage": 0.67
+  },
+  {
+   "asset": "WTI",
+   "start": "2005-01-13",
+   "end": "2007-01-16",
+   "horizon": 7,
+   "chosen": "naive",
+   "best_by_error": "arima",
+   "fallback": true,
+   "holdout_rmse": {
+    "naive": 2.294613034825662,
+    "drift": 2.353386576631096,
+    "ets": 2.3273493524776514,
+    "arima": 2.4176470586133334,
+    "linear": 3.1797942961352215,
+    "linear_x1.04": 4.926159556733351
+   },
+   "interval_coverage": 0.7959183673469388
+  },
+  {
+   "asset": "WTI",
+   "start": "2007-01-17",
+   "end": "2009-01-12",
+   "horizon": 1,
+   "chosen": "naive",
+   "best_by_error": "naive",
+   "fallback": false,
+   "holdout_rmse": {
+    "naive": 4.213247203761013,
+    "drift": 4.227491346719712,
+    "ets": 4.194123621767241,
+    "arima": 4.245584995983745,
+    "linear": 10.604896509057742,
+    "linear_x1.04": 12.760008597100988
+   },
+   "interval_coverage": 0.43
+  },
+  {
+   "asset": "WTI",
+   "start": "2007-01-17",
+   "end": "2009-01-12",
+   "horizon": 7,
+   "chosen": "naive",
+   "best_by_error": "drift",
+   "fallback": true,
+   "holdout_rmse": {
+    "naive": 8.000229843637019,
+    "drift": 8.305941722524679,
+    "ets": 7.740625420517979,
+    "arima": 7.898615691109818,
+    "linear": 10.843357367203167,
+    "linear_x1.04": 13.104288717875447
+   },
+   "interval_coverage": 0.32653061224489793
+  },
+  {
+   "asset": "WTI",
+   "start": "2009-01-13",
+   "end": "2011-01-07",
+   "horizon": 1,
+   "chosen": "naive",
+   "best_by_error": "naive",
+   "fallback": false,
+   "holdout_rmse": {
+    "naive": 1.2799332013820088,
+    "drift": 1.2760867783857257,
+    "ets": 1.2799469844390987,
+    "arima": 1.2969928315797237,
+    "linear": 3.678647572956354,
+    "linear_x1.04": 4.009239760081938
+   },
+   "interval_coverage": 0.94
+  },
+  {
+   "asset": "WTI",
+   "start": "2009-01-13",
+   "end": "2011-01-07",
+   "horizon": 7,
+   "chosen": "naive",
+   "best_by_error": "naive",
+   "fallback": false,
+   "holdout_rmse": {
+    "naive": 2.397832567217353,
+    "drift": 2.2840974287822777,
+    "ets": 2.397832567485217,
+    "arima": 2.3927183207762495,
+    "linear": 3.648596287950257,
+    "linear_x1.04": 3.7945338546721046
+   },
+   "interval_coverage": 0.9387755102040817
+  },
+  {
+   "asset": "WTI",
+   "start": "2011-01-10",
+   "end": "2013-01-04",
+   "horizon": 1,
+   "chosen": "naive",
+   "best_by_error": "ets",
+   "fallback": true,
+   "holdout_rmse": {
+    "naive": 1.2983243046327055,
+    "drift": 1.2992349058793664,
+    "ets": 1.2949521086779734,
+    "arima": 1.3062049312108883,
+    "linear": 2.8965178611570637,
+    "linear_x1.04": 5.313092914945193
+   },
+   "interval_coverage": 0.94
+  },
+  {
+   "asset": "WTI",
+   "start": "2011-01-10",
+   "end": "2013-01-04",
+   "horizon": 7,
+   "chosen": "naive",
+   "best_by_error": "ets",
+   "fallback": true,
+   "holdout_rmse": {
+    "naive": 2.6295044927801543,
+    "drift": 2.637075569466388,
+    "ets": 2.625672636638308,
+    "arima": 2.630330987561404,
+    "linear": 2.932367457838308,
+    "linear_x1.04": 5.3930463114315526
+   },
+   "interval_coverage": 0.8469387755102041
+  },
+  {
+   "asset": "WTI",
+   "start": "2013-01-07",
+   "end": "2015-01-02",
+   "horizon": 1,
+   "chosen": "naive",
+   "best_by_error": "naive",
+   "fallback": false,
+   "holdout_rmse": {
+    "naive": 1.7057048396484074,
+    "drift": 1.6976639227686134,
+    "ets": 1.678077706652355,
+    "arima": 1.6711107879431837,
+    "linear": 4.498854353438895,
+    "linear_x1.04": 7.315720615665516
+   },
+   "interval_coverage": 0.46
+  },
+  {
+   "asset": "WTI",
+   "start": "2013-01-07",
+   "end": "2015-01-02",
+   "horizon": 7,
+   "chosen": "naive",
+   "best_by_error": "ets",
+   "fallback": true,
+   "holdout_rmse": {
+    "naive": 3.125877019790947,
+    "drift": 3.0706608148447048,
+    "ets": 3.0979391211188614,
+    "arima": 3.1247171703159284,
+    "linear": 5.358628716108648,
+    "linear_x1.04": 8.297037180182834
+   },
+   "interval_coverage": 0.3979591836734694
+  },
+  {
+   "asset": "WTI",
+   "start": "2015-01-05",
+   "end": "2016-12-29",
+   "horizon": 1,
+   "chosen": "naive",
+   "best_by_error": "ets",
+   "fallback": true,
+   "holdout_rmse": {
+    "naive": 1.0815091307982567,
+    "drift": 1.0825860487101502,
+    "ets": 1.0903324418165812,
+    "arima": 1.110656746043506,
+    "linear": 2.732524130405918,
+    "linear_x1.04": 2.783433789493926
+   },
+   "interval_coverage": 0.95
+  },
+  {
+   "asset": "WTI",
+   "start": "2015-01-05",
+   "end": "2016-12-29",
+   "horizon": 7,
+   "chosen": "naive",
+   "best_by_error": "naive",
+   "fallback": false,
+   "holdout_rmse": {
+    "naive": 2.610336009335322,
+    "drift": 2.6254335279657597,
+    "ets": 2.6097563551172853,
+    "arima": 2.6173123577866324,
+    "linear": 2.763153534301108,
+    "linear_x1.04": 2.780330238557483
+   },
+   "interval_coverage": 0.7551020408163265
+  },
+  {
+   "asset": "WTI",
+   "start": "2016-12-30",
+   "end": "2019-01-03",
+   "horizon": 1,
+   "chosen": "naive",
+   "best_by_error": "ets",
+   "fallback": true,
+   "holdout_rmse": {
+    "naive": 1.3090825031295783,
+    "drift": 1.3123774181701569,
+    "ets": 1.305781160937437,
+    "arima": 1.2983296337464438,
+    "linear": 3.71765554751789,
+    "linear_x1.04": 5.364547048062403
+   },
+   "interval_coverage": 0.92
+  },
+  {
+   "asset": "WTI",
+   "start": "2016-12-30",
+   "end": "2019-01-03",
+   "horizon": 7,
+   "chosen": "naive",
+   "best_by_error": "naive",
+   "fallback": false,
+   "holdout_rmse": {
+    "naive": 2.714832275797953,
+    "drift": 2.7683784173664625,
+    "ets": 2.718761867725555,
+    "arima": 2.6330694529120326,
+    "linear": 3.78250646365298,
+    "linear_x1.04": 5.407690954347063
+   },
+   "interval_coverage": 0.5612244897959183
+  }
+ ]
+}

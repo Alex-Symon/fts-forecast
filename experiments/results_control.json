@@ -1,0 +1,284 @@
+{
+ "summary": {
+  "configurations": 6,
+  "1": {
+   "naive": {
+    "geo_mean_ratio": 1.0,
+    "worst": 1.0,
+    "better_than_naive": 0,
+    "p_auto_better": 0.5
+   },
+   "drift": {
+    "geo_mean_ratio": 0.7208022588596725,
+    "worst": 1.0014432533641486,
+    "better_than_naive": 1,
+    "p_auto_better": 0.625
+   },
+   "ets": {
+    "geo_mean_ratio": 0.72783989069784,
+    "worst": 1.0105005193659105,
+    "better_than_naive": 1,
+    "p_auto_better": 0.25
+   },
+   "arima": {
+    "geo_mean_ratio": 0.7341672849478351,
+    "worst": 1.0218509679463144,
+    "better_than_naive": 1,
+    "p_auto_better": 0.25
+   },
+   "linear": {
+    "geo_mean_ratio": 2.1808028873863705,
+    "worst": 2.44432598619048,
+    "better_than_naive": 0,
+    "p_auto_better": 0.125
+   },
+   "linear_x1.04": {
+    "geo_mean_ratio": 4.975806108416385,
+    "worst": 22.02263715189281,
+    "better_than_naive": 0,
+    "p_auto_better": 0.125
+   },
+   "auto": {
+    "geo_mean_ratio": 0.7243478481186784,
+    "worst": 1.0,
+    "better_than_naive": 1,
+    "p_auto_better": null
+   },
+   "auto_without_test": {
+    "geo_mean_ratio": 0.7268743680824725,
+    "worst": 1.0105005193659105,
+    "better_than_naive": 1,
+    "p_auto_better": 0.5
+   }
+  },
+  "7": {
+   "naive": {
+    "geo_mean_ratio": 1.0,
+    "worst": 1.0,
+    "better_than_naive": 0,
+    "p_auto_better": 0.5
+   },
+   "drift": {
+    "geo_mean_ratio": 0.6279712641956027,
+    "worst": 1.000209463989261,
+    "better_than_naive": 2,
+    "p_auto_better": 0.875
+   },
+   "ets": {
+    "geo_mean_ratio": 0.6674523215462784,
+    "worst": 0.9999999984153187,
+    "better_than_naive": 3,
+    "p_auto_better": 1.0
+   },
+   "arima": {
+    "geo_mean_ratio": 0.6348028684800994,
+    "worst": 0.9405494019712508,
+    "better_than_naive": 3,
+    "p_auto_better": 1.0
+   },
+   "linear": {
+    "geo_mean_ratio": 0.8704278568013498,
+    "worst": 1.283826409007675,
+    "better_than_naive": 1,
+    "p_auto_better": 0.125
+   },
+   "linear_x1.04": {
+    "geo_mean_ratio": 1.9493151700287266,
+    "worst": 5.133453803906019,
+    "better_than_naive": 0,
+    "p_auto_better": 0.125
+   },
+   "auto": {
+    "geo_mean_ratio": 0.6719963650117631,
+    "worst": 1.0,
+    "better_than_naive": 1,
+    "p_auto_better": null
+   },
+   "auto_without_test": {
+    "geo_mean_ratio": 0.6525657940358645,
+    "worst": 1.0,
+    "better_than_naive": 2,
+    "p_auto_better": 1.0
+   }
+  },
+  "all": {
+   "naive": {
+    "geo_mean_ratio": 1.0,
+    "worst": 1.0,
+    "better_than_naive": 0,
+    "p_auto_better": 0.25
+   },
+   "drift": {
+    "geo_mean_ratio": 0.672787563597273,
+    "worst": 1.0014432533641486,
+    "better_than_naive": 3,
+    "p_auto_better": 0.78125
+   },
+   "ets": {
+    "geo_mean_ratio": 0.6969924137035229,
+    "worst": 1.0105005193659105,
+    "better_than_naive": 4,
+    "p_auto_better": 0.59375
+   },
+   "arima": {
+    "geo_mean_ratio": 0.6826796455359806,
+    "worst": 1.0218509679463144,
+    "better_than_naive": 4,
+    "p_auto_better": 0.84375
+   },
+   "linear": {
+    "geo_mean_ratio": 1.377763253746417,
+    "worst": 2.44432598619048,
+    "better_than_naive": 1,
+    "p_auto_better": 0.015625
+   },
+   "linear_x1.04": {
+    "geo_mean_ratio": 3.114388275449556,
+    "worst": 22.02263715189281,
+    "better_than_naive": 0,
+    "p_auto_better": 0.015625
+   },
+   "auto": {
+    "geo_mean_ratio": 0.6976812459424752,
+    "worst": 1.0,
+    "better_than_naive": 2,
+    "p_auto_better": null
+   },
+   "auto_without_test": {
+    "geo_mean_ratio": 0.6887186284485529,
+    "worst": 1.0105005193659105,
+    "better_than_naive": 3,
+    "p_auto_better": 0.75
+   }
+  },
+  "interval_coverage": {
+   "1": 0.7933333333333333,
+   "7": 0.7414965986394558
+  },
+  "fallbacks": 3,
+  "chosen": {
+   "naive": 4,
+   "drift": 0,
+   "ets": 1,
+   "arima": 1,
+   "linear": 0
+  },
+  "best_by_error": {
+   "naive": 1,
+   "drift": 0,
+   "ets": 3,
+   "arima": 2,
+   "linear": 0
+  }
+ },
+ "rows": [
+  {
+   "asset": "VIX",
+   "start": "2015-01-08",
+   "end": "2017-01-04",
+   "horizon": 1,
+   "chosen": "naive",
+   "best_by_error": "ets",
+   "fallback": true,
+   "holdout_rmse": {
+    "naive": 1.1805511424754118,
+    "drift": 1.182254976883339,
+    "ets": 1.1805511416230972,
+    "arima": 1.2029312485648003,
+    "linear": 2.6228092226274753,
+    "linear_x1.04": 2.914693861197309
+   },
+   "interval_coverage": 0.82
+  },
+  {
+   "asset": "VIX",
+   "start": "2015-01-08",
+   "end": "2017-01-04",
+   "horizon": 7,
+   "chosen": "naive",
+   "best_by_error": "arima",
+   "fallback": true,
+   "holdout_rmse": {
+    "naive": 2.4101816342765705,
+    "drift": 2.4106864805365293,
+    "ets": 2.410181630457201,
+    "arima": 2.2070995248409555,
+    "linear": 2.634936535056209,
+    "linear_x1.04": 2.927874668160378
+   },
+   "interval_coverage": 0.7857142857142857
+  },
+  {
+   "asset": "VIX",
+   "start": "2017-01-05",
+   "end": "2019-01-03",
+   "horizon": 1,
+   "chosen": "naive",
+   "best_by_error": "ets",
+   "fallback": true,
+   "holdout_rmse": {
+    "naive": 1.8437689660041465,
+    "drift": 1.8439713663990789,
+    "ets": 1.8631294977379378,
+    "arima": 1.8840571025807125,
+    "linear": 4.506772396135487,
+    "linear_x1.04": 4.177528136948904
+   },
+   "interval_coverage": 0.68
+  },
+  {
+   "asset": "VIX",
+   "start": "2017-01-05",
+   "end": "2019-01-03",
+   "horizon": 7,
+   "chosen": "naive",
+   "best_by_error": "naive",
+   "fallback": false,
+   "holdout_rmse": {
+    "naive": 3.664588402981337,
+    "drift": 3.662097046322001,
+    "ets": 3.5907500559866716,
+    "arima": 3.4467264308948775,
+    "linear": 4.7046953698907,
+    "linear_x1.04": 4.352702883099115
+   },
+   "interval_coverage": 0.6326530612244898
+  },
+  {
+   "asset": "Core CPI",
+   "start": "1977-02-01",
+   "end": "2018-11-01",
+   "horizon": 1,
+   "chosen": "arima",
+   "best_by_error": "arima",
+   "fallback": false,
+   "holdout_rmse": {
+    "naive": 0.41032913618216316,
+    "drift": 0.15342875308758322,
+    "ets": 0.15656813485414492,
+    "arima": 0.15594587041268287,
+    "linear": 0.7836832694378298,
+    "linear_x1.04": 9.03652967898939
+   },
+   "interval_coverage": 0.88
+  },
+  {
+   "asset": "Core CPI",
+   "start": "1977-02-01",
+   "end": "2018-11-01",
+   "horizon": 7,
+   "chosen": "ets",
+   "best_by_error": "ets",
+   "fallback": false,
+   "holdout_rmse": {
+    "naive": 1.745850582123805,
+    "drift": 0.4325444852899459,
+    "ets": 0.5297949857867524,
+    "arima": 0.5185253072856327,
+    "linear": 0.8203113585180014,
+    "linear_x1.04": 8.962243311854985
+   },
+   "interval_coverage": 0.8061224489795918
+  }
+ ]
+}

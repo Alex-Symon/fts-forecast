@@ -1,0 +1,7 @@
+{
+ "legacy": 15.166,
+ "legacy_without_lstm": 5.791,
+ "new": 0.623,
+ "new_repeated": 0.076,
+ "new_with_lstm": 74.425
+}

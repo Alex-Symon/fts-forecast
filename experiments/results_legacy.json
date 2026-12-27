@@ -1,0 +1,60 @@
+{
+ "request": {
+  "status": 200,
+  "template_variables": 18,
+  "rmse_arima": 33.48,
+  "rmse_lstm": 75.79,
+  "rmse_naive": 32.18552076773789,
+  "decision": "SELL",
+  "mean_linear_forecast": 2567.2803273971813,
+  "arima_tomorrow_is_for": "2018-12-28",
+  "last_date": "2018-12-31"
+ },
+ "linear": {
+  "rmse_with_multiplier": 163.52599802926656,
+  "rmse_without_multiplier": 87.29705445198232,
+  "rmse_naive": 86.59533450936986,
+  "mean_forecast_with_multiplier": 2567.2803273971813,
+  "mean_forecast_without_multiplier": 2468.5387763434437,
+  "last_close": 2506.850098
+ },
+ "lstm": {
+  "column": "Low",
+  "as_is": {
+   "runs": [
+    75.78699720474812,
+    73.83351997483935,
+    74.41181468061708,
+    76.41479374522318,
+    73.94130379057432
+   ],
+   "mean": 74.87768587920041
+  },
+  "close": {
+   "runs": [
+    68.69833641203584,
+    68.19125218823892,
+    68.48904665505829,
+    68.67695338162031,
+    68.57172909625365
+   ],
+   "mean": 68.5254635466414
+  },
+  "close_no_leak": {
+   "runs": [
+    74.8882468196362,
+    75.23670005493496,
+    82.46618625230586,
+    78.39009399112557,
+    75.444011214443
+   ],
+   "mean": 77.28504766648912
+  }
+ },
+ "yfinance_format_status": 500,
+ "missing_row_status": 500,
+ "outage_shown_as_not_found": true,
+ "leap_day_shown_as_not_found": true,
+ "file_written_outside": true,
+ "chart_overwritten": true
+}
