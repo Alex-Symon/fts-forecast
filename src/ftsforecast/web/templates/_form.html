@@ -1,5 +1,13 @@
+{% set examples = [('GSPC', 'індекс S&P 500'), ('IXIC', 'індекс NASDAQ'), ('WTI', 'нафта WTI'), ('AAPL', 'акції Apple'), ('TSLA', 'акції Tesla'), ('BTC-USD', 'біткоїн'), ('EURUSD=X', 'курс євро до долара')] %}
 <form action="{{ url_for('pages.forecast_page') }}" method="get">
-  <label>Тікер <input name="ticker" required maxlength="15" placeholder="GSPC" value="{{ ticker or '' }}"></label>
-  <label>Горизонт, днів <input name="horizon" type="number" min="1" max="30" value="{{ horizon or 7 }}"></label>
+  <label>Код активу на біржі (тікер) <input class="wide" name="ticker" required maxlength="15" list="tickers" autocomplete="off" aria-describedby="ticker-hint" placeholder="наприклад, AAPL" value="{{ ticker or '' }}"></label>
+  <label>На скільки днів уперед <input name="horizon" type="number" min="1" max="30" value="{{ horizon or 7 }}"></label>
   <button>Побудувати прогноз</button>
+  <datalist id="tickers">{% for code, title in examples %}<option value="{{ code }}">{{ title }}</option>{% endfor %}</datalist>
+  <div class="hint" id="ticker-hint">
+    <p>Тікер – це коротке позначення акції, індексу чи валюти: наприклад, AAPL означає акції Apple. Впишіть свій або натисніть готовий приклад:</p>
+    <ul>{% for code, title in examples %}<li><a href="{{ url_for('pages.forecast_page', ticker=code, horizon=horizon or 7) }}"><b>{{ code }}</b> {{ title }}</a></li>{% endfor %}</ul>
+    <p>GSPC, IXIC і WTI – навчальні приклади на архівних даних до початку 2019 року, решта завантажується з Yahoo Finance.</p>
+    <p>Інші тікери можна знайти за назвою компанії на <a href="https://finance.yahoo.com/lookup/" target="_blank" rel="noopener">Yahoo Finance</a>.</p>
+  </div>
 </form>

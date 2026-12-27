@@ -16,6 +16,11 @@
   form { display:flex; flex-wrap:wrap; gap:12px; align-items:end; background:#fff; border:1px solid var(--line); border-radius:8px; padding:16px; margin:16px 0; }
   label { display:grid; gap:4px; font-size:14px; color:var(--muted); }
   input { font:inherit; padding:8px 10px; border:1px solid #aab4c0; border-radius:6px; width:180px; color:var(--ink); }
+  input.wide { width:260px; }
+  .hint { flex-basis:100%; font-size:14px; color:var(--muted); } .hint p { margin:0 0 8px; } .hint p:last-child { margin:0; }
+  .hint ul { display:flex; flex-wrap:wrap; gap:8px; list-style:none; margin:0 0 10px; padding:0; }
+  .hint li a { display:block; padding:4px 10px; border:1px solid var(--line); border-radius:6px; background:var(--bg); color:var(--ink); text-decoration:none; }
+  .hint li a:hover, .hint li a:focus-visible { border-color:var(--blue); } .hint p a { color:var(--blue); }
   button { font:inherit; font-weight:600; padding:9px 18px; border:0; border-radius:6px; background:var(--blue); color:#fff; cursor:pointer; }
   .error { border-left:4px solid #b3261e; background:#fff; padding:10px 14px; }
   .note { border-left:4px solid var(--accent); background:#fff; padding:10px 14px; margin:14px 0; }
@@ -25,6 +30,7 @@
   table { width:100%; border-collapse:collapse; background:#fff; border:1px solid var(--line); font-variant-numeric:tabular-nums; }
   th,td { padding:8px 12px; border-bottom:1px solid var(--line); text-align:right; } th:first-child,td:first-child { text-align:left; }
   th { font-size:14px; color:var(--muted); font-weight:600; } tr.chosen { background:#fdf3e7; font-weight:600; }
+  details { margin:14px 0; } summary { cursor:pointer; font-size:18px; font-weight:600; margin-bottom:10px; }
   .scroll { overflow-x:auto; }
 </style>
 </head>

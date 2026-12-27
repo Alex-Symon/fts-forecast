@@ -2,25 +2,39 @@
 {% block title %}{{ result.ticker }} – прогноз{% endblock %}
 {% block content %}
 {% set ticker = result.ticker %}{% set horizon = result.horizon %}
-<h1>{{ result.ticker }}: прогноз на {{ result.horizon }} дн.</h1>
+{% set price = '%.4f' if result.last_close < 10 else '%.2f' %}
+{% set last_day = result.dates[-1].strftime('%d.%m.%Y') %}
+<h1>{{ result.ticker }}: прогноз ціни закриття на {{ result.horizon }} дн.</h1>
+<p>Прогнозується остання ціна кожного торгового дня з {{ result.dates[0].strftime('%d.%m.%Y') }} до {{ last_day }}. Очікувана ціна на {{ last_day }} – <b>{{ price|format(result['values'][-1]) }}</b>, розрахункові межі (інтервал 80 %) – від {{ price|format(result.lower[-1]) }} до {{ price|format(result.upper[-1]) }}.</p>
 <p class="muted">Останні дані: {{ result.last_date.strftime('%d.%m.%Y') }}, джерело: {{ result.source }}</p>
 <div class="facts">
-  <div><span>Остання ціна</span><b>{{ '%.2f'|format(result.last_close) }}</b></div>
-  <div><span>Прогноз на останній день</span><b>{{ '%.2f'|format(result['values'][-1]) }}</b></div>
-  <div><span>Очікуваний напрям</span><b>{{ result.outlook }}</b></div>
+  <div><span>Остання відома ціна</span><b>{{ price|format(result.last_close) }}</b></div>
+  <div><span>Прогноз ціни на {{ last_day }}</span><b>{{ price|format(result['values'][-1]) }}</b></div>
+  <div><span>Очікуваний напрям ціни</span><b>{{ result.outlook }}</b></div>
   <div><span>Обрана модель</span><b>{{ titles[result.report.chosen] }}</b></div>
 </div>
+{% if result.outlook == 'невизначено' %}
+<p class="note">Напрям невизначений: поточна ціна лежить у межах прогнозу, тому не можна впевнено сказати, зростатиме вона чи знижуватиметься.</p>
+{% endif %}
 {% if result.report.fallback %}
-<p class="note">Найменшу похибку мала модель «{{ titles[result.report.best_by_error] }}», але її перевага над наївним прогнозом статистично не підтверджена. Тому показано наївний прогноз.</p>
+<p class="note">Найменшу похибку мала модель «{{ titles[result.report.best_by_error] }}», але її перевага над наївним прогнозом статистично не підтверджена. Тому показано наївний прогноз: ціна залишиться такою, як остання відома.</p>
 {% endif %}
 <div class="chart">{{ chart|safe }}</div>
+<details{% if horizon <= 10 %} open{% endif %}><summary>Прогноз ціни за днями</summary>
+<div class="scroll"><table>
+<tr><th>Дата</th><th>Очікувана ціна</th><th>Нижня межа</th><th>Верхня межа</th></tr>
+{% for day in result.dates %}
+<tr><td>{{ day.strftime('%d.%m.%Y') }}</td><td>{{ price|format(result['values'][loop.index0]) }}</td><td>{{ price|format(result.lower[loop.index0]) }}</td><td>{{ price|format(result.upper[loop.index0]) }}</td></tr>
+{% endfor %}
+</table></div></details>
 <h2>Порівняння моделей ({{ result.report.windows }} вікон перевірки)</h2>
+<p class="muted">Наскільки кожна модель помилялася на минулих даних. Що менші RMSE і MAE, то точніша модель.</p>
 <div class="scroll"><table>
 <tr><th>Модель</th><th>RMSE</th><th>MAE</th><th>RMSE / наївний</th><th>Напрям</th><th>p-значення</th></tr>
 {% for s in result.report.scores %}
-<tr{% if s.name == result.report.chosen %} class="chosen"{% endif %}><td>{{ s.title }}</td><td>{{ '%.2f'|format(s.rmse) }}</td><td>{{ '%.2f'|format(s.mae) }}</td><td>{{ '%.3f'|format(s.rel_rmse) if s.rel_rmse is not none else '–' }}</td><td>{{ '%.0f %%'|format(s.direction*100) if s.direction is not none else '–' }}</td><td>{{ '%.3f'|format(s.p_value) if s.p_value is not none else '–' }}</td></tr>
+<tr{% if s.name == result.report.chosen %} class="chosen"{% endif %}><td>{{ s.title }}</td><td>{{ price|format(s.rmse) }}</td><td>{{ price|format(s.mae) }}</td><td>{{ '%.3f'|format(s.rel_rmse) if s.rel_rmse is not none else '–' }}</td><td>{{ '%.0f %%'|format(s.direction*100) if s.direction is not none else '–' }}</td><td>{{ '%.3f'|format(s.p_value) if s.p_value is not none else '–' }}</td></tr>
 {% endfor %}
 </table></div>
-<p class="muted" style="margin-top:12px">Похибка на відкладених даних: {{ '%.2f'|format(result.holdout_rmse) }}, наївного прогнозу: {{ '%.2f'|format(result.holdout_naive_rmse) }}. Прогноз не є інвестиційною порадою.</p>
+<p class="muted" style="margin-top:12px">Похибка на відкладених даних: {{ price|format(result.holdout_rmse) }}, наївного прогнозу: {{ price|format(result.holdout_naive_rmse) }}. Прогноз не є інвестиційною порадою.</p>
 {% include "_form.html" %}
 {% endblock %}
