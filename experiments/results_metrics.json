@@ -12,10 +12,10 @@
  },
  "after": {
   "files": 21,
-  "lines": 1215,
-  "functions": 81,
+  "lines": 1224,
+  "functions": 82,
   "longest_function": 37,
-  "mean_function": 8.0,
+  "mean_function": 7.9,
   "mean_complexity": 2.0,
   "max_complexity": 8,
   "pylint": 10.0,

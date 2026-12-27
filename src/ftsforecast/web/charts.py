@@ -4,9 +4,18 @@ from __future__ import annotations
 
 import io
 
+from matplotlib.axes import Axes
+from matplotlib.dates import DateFormatter, MonthLocator
 from matplotlib.figure import Figure
 
 from ..domain import ForecastResult, PriceSeries
+
+
+def _draw_grid(axes: Axes) -> None:
+    """Горизонтальна сітка й підписи місяців, що не накладаються."""
+    axes.grid(axis="y", color="#e3e6ea", linewidth=0.8)
+    axes.xaxis.set_major_locator(MonthLocator())
+    axes.xaxis.set_major_formatter(DateFormatter("%Y-%m"))
 
 
 def forecast_svg(series: PriceSeries, result: ForecastResult, points: int = 90) -> str:
@@ -38,7 +47,7 @@ def forecast_svg(series: PriceSeries, result: ForecastResult, points: int = 90) 
         linewidth=2,
         label="Прогноз",
     )
-    axes.grid(axis="y", color="#e3e6ea", linewidth=0.8)
+    _draw_grid(axes)
     axes.spines[["top", "right"]].set_visible(False)
     axes.legend(frameon=False, loc="upper left", ncols=3)
     axes.margins(y=0.18)
