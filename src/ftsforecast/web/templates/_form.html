@@ -1,0 +1,5 @@
+<form action="{{ url_for('pages.forecast_page') }}" method="get">
+  <label>Тікер <input name="ticker" required maxlength="15" placeholder="GSPC" value="{{ ticker or '' }}"></label>
+  <label>Горизонт, днів <input name="horizon" type="number" min="1" max="30" value="{{ horizon or 7 }}"></label>
+  <button>Побудувати прогноз</button>
+</form>

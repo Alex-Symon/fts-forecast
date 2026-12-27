@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}{{ result.ticker }} – прогноз{% endblock %}
+{% block content %}
+{% set ticker = result.ticker %}{% set horizon = result.horizon %}
+<h1>{{ result.ticker }}: прогноз на {{ result.horizon }} дн.</h1>
+<p class="muted">Останні дані: {{ result.last_date.strftime('%d.%m.%Y') }}, джерело: {{ result.source }}</p>
+<div class="facts">
+  <div><span>Остання ціна</span><b>{{ '%.2f'|format(result.last_close) }}</b></div>
+  <div><span>Прогноз на останній день</span><b>{{ '%.2f'|format(result['values'][-1]) }}</b></div>
+  <div><span>Очікуваний напрям</span><b>{{ result.outlook }}</b></div>
+  <div><span>Обрана модель</span><b>{{ titles[result.report.chosen] }}</b></div>
+</div>
+{% if result.report.fallback %}
+<p class="note">Найменшу похибку мала модель «{{ titles[result.report.best_by_error] }}», але її перевага над наївним прогнозом статистично не підтверджена. Тому показано наївний прогноз.</p>
+{% endif %}
+<div class="chart">{{ chart|safe }}</div>
+<h2>Порівняння моделей ({{ result.report.windows }} вікон перевірки)</h2>
+<div class="scroll"><table>
+<tr><th>Модель</th><th>RMSE</th><th>MAE</th><th>RMSE / наївний</th><th>Напрям</th><th>p-значення</th></tr>
+{% for s in result.report.scores %}
+<tr{% if s.name == result.report.chosen %} class="chosen"{% endif %}><td>{{ s.title }}</td><td>{{ '%.2f'|format(s.rmse) }}</td><td>{{ '%.2f'|format(s.mae) }}</td><td>{{ '%.3f'|format(s.rel_rmse) if s.rel_rmse is not none else '–' }}</td><td>{{ '%.0f %%'|format(s.direction*100) if s.direction is not none else '–' }}</td><td>{{ '%.3f'|format(s.p_value) if s.p_value is not none else '–' }}</td></tr>
+{% endfor %}
+</table></div>
+<p class="muted" style="margin-top:12px">Похибка на відкладених даних: {{ '%.2f'|format(result.holdout_rmse) }}, наївного прогнозу: {{ '%.2f'|format(result.holdout_naive_rmse) }}. Прогноз не є інвестиційною порадою.</p>
+{% include "_form.html" %}
+{% endblock %}

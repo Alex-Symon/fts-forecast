@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Прогноз ціни активу</h1>
+<p class="muted">Система перевіряє кілька моделей на минулих даних і обирає одну лише тоді, коли вона справді точніша за наївний прогноз.</p>
+{% if error %}<p class="error" role="alert">{{ error }}</p>{% endif %}
+{% include "_form.html" %}
+<h2>Моделі</h2>
+<ul>{% for title in models.values() %}<li>{{ title }}</li>{% endfor %}</ul>
+{% endblock %}
